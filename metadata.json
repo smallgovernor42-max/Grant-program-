@@ -1,0 +1,6 @@
+{
+  "name": "GrantConnect",
+  "description": "Original grant-program communication workspace connecting program administrators, applicants, and a Gemini-powered applicant assistance demo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
